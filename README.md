@@ -41,6 +41,7 @@
 | Project | Description | Tech Stack | Status |
 | :--- | :--- | :--- | :--- |
 | **[ShopBill Offline](https://github.com/dipanjandas-220711/shopbill-offline)** | 100% offline POS billing, inventory tracking, customer Khata, and receipt generator PWA | HTML5, CSS3, JavaScript, PWA | 🟢 Active |
+| **[Number_Guessing_Game](https://github.com/dipanjandas-220711/Number_Guessing_Game)** | A number dependent game, guess the number to win, levels and difficultys | Python | 🟢 Active |
 | **Python & C Experiments** | Console games, GUI tools, and algorithmic problem-solving utilities | Python, C, Pygame | 🟡 Ongoing |
 <!-- Add new projects as new table rows above this line -->
 
